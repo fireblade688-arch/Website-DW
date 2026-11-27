@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impressum | David Willer</title>
+<meta name="description" content="Impressum der Website von David Willer.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 72 72%22 role=%22img%22 aria-label=%22Logo David Willer%22%3E%3Crect width=%2272%22 height=%2272%22 rx=%2214%22 fill=%22%230F4C5C%22/%3E%3Cpath d=%22M15 20V52H23A16 16 0 0 0 23 20Z%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%225.5%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M43 20L47.5 52L52.5 34L57.5 52%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%225.5%22 stroke-linejoin=%22round%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M57.5 52L62 15%22 fill=%22none%22 stroke=%22%23F5B700%22 stroke-width=%225.5%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#F4F6F5; --surface:#FFFFFF; --ink:#14242B; --muted:#55666D;
+  --petrol:#0F4C5C; --petrol-ink:#FFFFFF; --signal:#F5B700; --line:#D3DBDA;
+  --band:#0F4C5C; --band-ink:#EEF4F3; --band-muted:#B5CDD2;
+  --display:"Bahnschrift","DIN Alternate","DIN Condensed","Roboto Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --paper:#0E1B20; --surface:#16282F; --ink:#E9EFEE; --muted:#A3B4B9;
+    --petrol:#8ED0DE; --petrol-ink:#0E1B20; --line:#2B4048;
+    --band:#16282F; --band-ink:#E9EFEE; --band-muted:#A3B4B9;
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;-webkit-text-size-adjust:100%}
+img,svg{max-width:100%}
+a{color:var(--petrol);text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:2px}
+h1,h2,h3{overflow-wrap:break-word;text-wrap:balance;font-family:var(--display);font-weight:700;line-height:1.1;margin:0;letter-spacing:.005em}
+h1{font-size:clamp(2.2rem,5.2vw,3.9rem);line-height:1.04}
+h2{font-size:clamp(1.9rem,3.6vw,2.75rem)}
+h3{font-size:1.35rem}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1120px;min-width:0;margin:0 auto;padding:0 1.5rem}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:var(--surface);padding:.5rem 1rem;z-index:5}
+
+/* Kopfzeile */
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1rem;padding-bottom:1rem;flex-wrap:wrap}
+.brand{font-family:var(--display);font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none}
+.top nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.top nav a{color:var(--ink);text-decoration:none;font-size:.98rem}
+.top nav a:hover{text-decoration:underline;text-decoration-color:var(--signal);text-decoration-thickness:3px}
+
+/* Schaltflächen */
+.btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:1.1rem;padding:.8rem 1.4rem;border-radius:4px;text-decoration:none;border:2px solid var(--petrol)}
+.btn-main{background:var(--petrol);color:var(--petrol-ink)}
+.btn-main:hover{background:var(--signal);border-color:var(--signal);color:#14242B}
+.btn-quiet{color:var(--petrol);background:transparent}
+.btn-quiet:hover{background:var(--petrol);color:var(--petrol-ink)}
+
+/* Einstieg */
+.hero{padding:4.5rem 0 4rem}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:3.5rem;align-items:center}
+.hero-name{font-family:var(--display);font-size:1.3rem;color:var(--petrol);margin:0 0 .8rem;font-weight:700}
+.hero h1{margin-bottom:1.5rem}
+.hero h1 span{display:block}
+.lead{font-size:1.2rem;max-width:56ch;color:var(--ink)}
+.actions{display:flex;gap:.9rem;flex-wrap:wrap;margin:2rem 0 1.6rem}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem 2rem;list-style:none;padding:0;margin:0;color:var(--muted);font-size:.98rem}
+.facts li{padding-left:1rem;border-left:3px solid var(--signal)}
+.portrait{position:relative;aspect-ratio:4/5;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;text-align:center;color:var(--muted);font-size:.95rem;padding:1.5rem}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.portrait::before,.portrait::after{content:"";position:absolute;width:44px;height:44px;border:4px solid var(--signal)}
+.portrait::before{top:-10px;left:-10px;border-right:0;border-bottom:0}
+.portrait::after{bottom:-10px;right:-10px;border-left:0;border-top:0}
+
+/* Kennzahlen als Maßzeichnung */
+.band{background:var(--band);color:var(--band-ink);padding:4.5rem 0}
+.band h2{margin-bottom:.8rem}
+.band p{color:var(--band-muted)}
+.band .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3.5rem;align-items:center}
+.drawing{width:100%;height:auto;display:block}
+.drawing .bar{fill:var(--band-ink)}
+.drawing .bar-hi{fill:var(--signal)}
+.drawing .dim{stroke:var(--signal);stroke-width:1.5;fill:none}
+.drawing .base{stroke:var(--band-muted);stroke-width:1.5}
+.drawing text{font-family:var(--display);fill:var(--band-ink)}
+.drawing .val{font-size:34px;font-weight:700}
+.drawing .cap{font-size:15px;fill:var(--band-muted)}
+.drawing .mult{font-size:26px;font-weight:700;fill:var(--signal)}
+.figures{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 2rem;margin:2rem 0 0;padding:0}
+.figures div{border-top:1px solid var(--band-muted);padding-top:.7rem}
+.figures dt{font-family:var(--display);font-size:2.3rem;font-weight:700;line-height:1}
+.figures dd{margin:.35rem 0 0;color:var(--band-muted);font-size:.98rem}
+
+/* Abschnitte */
+.sec{padding:5rem 0}
+.sec + .sec{border-top:1px solid var(--line)}
+.sec-head{max-width:46rem;margin-bottom:2.8rem}
+.sec-head p{color:var(--muted);margin-top:1rem;font-size:1.12rem}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem 4rem}
+.pairs article{min-width:0;border-top:4px solid var(--petrol);padding-top:1.1rem}
+.pairs h3{margin-bottom:.6rem}
+.pairs p{color:var(--muted);margin:0}
+
+/* KI */
+.ki{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:4rem;align-items:start}
+.certs{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line)}
+.certs li{padding:1.1rem 1.4rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;align-items:baseline;flex-wrap:wrap}
+.certs li:last-child{border-bottom:0}
+.certs strong{font-family:var(--display);font-size:1.2rem}
+.state{font-size:.88rem;color:#14242B;background:var(--signal);padding:.1rem .6rem;border-radius:999px;white-space:nowrap}
+
+/* Werdegang */
+.path{list-style:none;margin:0;padding:0}
+.path li{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:2rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+.path li:last-child{border-bottom:1px solid var(--line)}
+.path time,.path .when{font-family:var(--display);font-weight:700;color:var(--petrol);font-size:1.1rem}
+.path h3{margin-bottom:.2rem}
+.path .org{color:var(--muted);margin:0 0 .5rem}
+.path p{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:2.2rem 0 0}
+.tags li{border:1px solid var(--line);background:var(--surface);padding:.3rem .8rem;border-radius:4px;font-size:.95rem}
+
+/* Fragen */
+details{border-top:1px solid var(--line);padding:1.1rem 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-family:var(--display);font-weight:700;font-size:1.3rem;cursor:pointer;list-style-position:outside}
+details p{margin:.8rem 0 0;color:var(--muted)}
+
+/* Kontakt */
+.contact{background:var(--surface);border:1px solid var(--line);border-left:8px solid var(--signal);padding:3rem}
+.contact h2{margin-bottom:1rem}
+.foot{padding:2.2rem 0 3rem;color:var(--muted);font-size:.92rem}
+.foot .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.foot a{color:var(--muted)}
+
+@media (max-width: 860px){
+  .hero .wrap,.band .wrap,.ki,.pairs{grid-template-columns:1fr;gap:2.5rem}
+  .portrait{max-width:20rem}
+  .hero{padding:3rem 0}
+  .sec,.band{padding:3.5rem 0}
+  .path li{grid-template-columns:1fr;gap:.3rem}
+  .contact{padding:2rem 1.5rem}
+  .top nav ul{gap:1rem}
+}
+
+/* Dynamik */
+html{scroll-padding-top:5rem}
+.progress{position:fixed;top:0;left:0;height:4px;width:100%;background:var(--signal);transform-origin:0 50%;transform:scaleX(0);z-index:20}
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 86%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.brand{display:flex;align-items:center;gap:.7rem}
+.logo{display:block;border-radius:8px}
+.open{display:inline-flex;align-items:center;gap:.6rem;font-size:.95rem;border:1px solid var(--line);background:var(--surface);padding:.35rem .9rem;border-radius:999px;margin:0 0 1.4rem}
+.open i{width:.6rem;height:.6rem;border-radius:50%;background:#1FA971;display:block}
+.ticker{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.9rem 0}
+.ticker-run{display:flex;width:max-content}
+.ticker ul{display:flex;list-style:none;margin:0;padding:0;font-family:var(--display);font-weight:700;font-size:1.15rem;white-space:nowrap}
+.ticker li{padding:0 1.6rem;position:relative}
+.ticker li::after{content:"";position:absolute;right:-.3rem;top:50%;width:.6rem;height:.6rem;background:var(--signal);transform:translateY(-50%) rotate(45deg)}
+.stop{padding:6.5rem 0}
+.stop-text{font-family:var(--display);font-weight:700;font-size:clamp(2.1rem,5.6vw,4.6rem);line-height:1.05;margin:0;max-width:none}
+.stop-text span{display:block}
+.stop-yellow{background:var(--signal);color:#14242B}
+.stop-dark{background:#0B171B;color:#EEF4F3}
+.stop-dark .big{color:var(--signal);font-size:clamp(3.4rem,11vw,9rem);line-height:.95;white-space:nowrap}
+.stop-dark .small{font-family:var(--body);font-weight:400;font-size:1.15rem;color:#B5CDD2;margin-top:1.4rem;max-width:52ch}
+@media (prefers-reduced-motion: no-preference){
+  .open i{animation:pulse 2s ease-out infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(31,169,113,.6)}100%{box-shadow:0 0 0 .7rem rgba(31,169,113,0)}}
+  .ticker-run{animation:run 38s linear infinite}
+  .ticker:hover .ticker-run{animation-play-state:paused}
+  @keyframes run{to{transform:translateX(-50%)}}
+  .hero .open,.hero-name,.hero h1 span,.hero .lead,.hero .actions,.hero .facts,.portrait{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .hero-name{animation-delay:.08s}.hero h1 span:nth-child(1){animation-delay:.16s}.hero h1 span:nth-child(2){animation-delay:.3s}
+  .hero .lead{animation-delay:.46s}.hero .actions{animation-delay:.58s}.hero .facts{animation-delay:.68s}.portrait{animation-delay:.35s}
+  @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+  .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .js .reveal.in{opacity:1;transform:none}
+  .js .drawing .grow{transform:scaleY(0);transform-origin:bottom;transform-box:fill-box;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+  .js .drawing.in .grow{transform:scaleY(1)}
+  .js .drawing .dimg{opacity:0;transition:opacity .6s 1.3s}
+  .js .drawing.in .dimg{opacity:1}
+  .btn{transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+}
+@media (max-width: 860px){.stop{padding:4rem 0}}
+
+/* Datenschutzhinweis */
+.notice{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:30;max-width:46rem;margin:0 auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-left:6px solid var(--signal);box-shadow:0 12px 40px rgba(10,25,30,.25);padding:1rem 1.2rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.notice[hidden]{display:none}
+.notice p{margin:0;flex:1 1 18rem;font-size:.95rem;max-width:none}
+.notice button{font-family:var(--display);font-weight:700;font-size:1rem;padding:.6rem 1.2rem;border-radius:4px;border:2px solid var(--petrol);background:var(--petrol);color:var(--petrol-ink);cursor:pointer}
+.notice button:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+
+.legal{padding:3.5rem 0 5rem}
+.legal .wrap{max-width:780px}
+.legal h1{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:1.5rem}
+.legal h2{font-size:1.6rem;margin:2.6rem 0 .8rem}
+.legal h3{font-size:1.2rem;margin:1.6rem 0 .5rem}
+.legal ul{padding-left:1.2rem;max-width:68ch}
+.legal address{font-style:normal;margin:0 0 1em}
+.fill{background:var(--signal);color:#14242B;padding:0 .3em;border-radius:3px;font-weight:600}
+.back{display:inline-block;margin-bottom:2rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg class="logo" viewBox="0 0 72 72" width="40" height="40" aria-hidden="true"><rect width="72" height="72" rx="14" fill="#0F4C5C"/><path d="M15 20V52H23A16 16 0 0 0 23 20Z" fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round"/><path d="M43 20L47.5 52L52.5 34L57.5 52" fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M57.5 52L62 15" fill="none" stroke="#F5B700" stroke-width="5.5" stroke-linecap="round"/></svg><span>David Willer</span></a>
+    <nav aria-label="Hauptnavigation"><ul><li><a href="index.html">Zur Startseite</a></li></ul></nav>
+  </div>
+</header>
+<main id="inhalt" class="legal">
+  <div class="wrap">
+    <h1>Impressum</h1>
+    <h2>Angaben gemäß § 5 DDG</h2>
+    <address>
+      David Willer<br>
+      Adolf-Meier-Straße 56<br>
+      32758 Detmold<br>
+      Deutschland
+    </address>
+    <h2>Kontakt</h2>
+    <p>E-Mail: <span class="fill">[E-Mail-Adresse]</span><br>
+    Telefon: <span class="fill">[Telefonnummer, alternativ ein zweiter schneller Kontaktweg]</span></p>
+    <h2>Art des Angebots</h2>
+    <p>Diese Website ist die persönliche berufliche Profilseite von David Willer. Über sie werden keine Waren oder Dienstleistungen verkauft.</p>
+    <h2>Verantwortlich für den Inhalt</h2>
+    <p>David Willer, Anschrift wie oben.</p>
+    <h2>Bildnachweis</h2>
+    <p>Porträtfoto: <span class="fill">[Name der Fotografin oder des Fotografen bzw. des Studios]</span><br>
+    Logo und Grafiken: David Willer</p>
+    <h2>Urheberrecht</h2>
+    <p>Texte, Grafiken und das Logo dieser Website sind urheberrechtlich geschützt. Eine Verwendung über das Zitatrecht hinaus bedarf meiner vorherigen Zustimmung.</p>
+    <h2>Haftung für Links</h2>
+    <p>Diese Website verlinkt auf meine Profile bei LinkedIn und XING. Für die Inhalte dieser externen Seiten sind die jeweiligen Betreiber verantwortlich. Zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar.</p>
+    <h2>Markenhinweis</h2>
+    <p>Genannte Unternehmens- und Produktnamen sind Marken ihrer jeweiligen Inhaber. Die Nennung dient allein der Beschreibung meines beruflichen Werdegangs.</p>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 David Willer, Detmold</span>
+    <span><a href="impressum.html">Impressum</a> und <a href="datenschutz.html">Datenschutz</a></span>
+  </div>
+</footer>
+<div class="notice" id="hinweis" role="region" aria-label="Datenschutzhinweis" hidden>
+  <p>Diese Website verwendet keine Cookies, kein Tracking und keine externen Dienste. Einzelheiten stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+  <button type="button" id="hinweis-ok">Verstanden</button>
+</div>
+<script>
+(function(){
+  var n=document.getElementById('hinweis'),seen=false;
+  try{seen=sessionStorage.getItem('hinweis')==='1';}catch(e){}
+  if(!seen)n.hidden=false;
+  document.getElementById('hinweis-ok').addEventListener('click',function(){
+    n.hidden=true;try{sessionStorage.setItem('hinweis','1');}catch(e){}
+  });
+})();
+</script>
+
+</body>
+</html>
